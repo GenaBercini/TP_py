@@ -1,6 +1,3 @@
-# Integrantes
-# Bercini Genaro, Egidi Kevin, Piccoli nicoli
-
 import getpass
 import os
 import pickle
